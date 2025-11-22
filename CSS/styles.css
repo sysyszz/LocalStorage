@@ -1,0 +1,89 @@
+:root{
+  --azul-1:#0785F2; 
+  --azul-2:#0597F2; 
+  --azul-3:#05AFF2;
+  --azul-4:#5EC8F2;
+  
+  --bs-primary: var(--azul-1);
+  --bs-primary-rgb: 7, 133, 242;
+
+  --bs-info: #004085; 
+  --bs-info-rgb: 0, 64, 133;
+  
+  --bs-light: #f3f6fc;
+  --bs-light-rgb: 243, 246, 252;
+  
+  --bg-light:#f8fafc;
+  --card-bg: #ffffff;
+  --text-dark:#17233b;
+}
+
+.bg-gradient{
+  background: linear-gradient(135deg, #eaf4ff 0%, #f7fbff 100%);
+  min-height:100vh;
+}
+
+.nav-primary{
+  background: linear-gradient(90deg,var(--azul-1), var(--azul-2));
+}
+
+.card, .perfil-container{
+  background: var(--card-bg);
+  border-radius: 12px;
+}
+
+.mw-420{ max-width:420px; }
+.mw-560{ max-width:560px; }
+
+.text-primary{ color: var(--azul-1) !important; }
+
+.perfil-container{
+  max-width: 780px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.perfil-header-card{
+  background: linear-gradient(135deg, var(--bs-info) 0%, #2c5aa0 100%);
+  color: white;
+  padding: 40px 20px;
+  text-align:center;
+}
+
+.avatar-perfil{
+  width:100px; height:100px;
+  border-radius:50%;
+  display:inline-flex; align-items:center; justify-content:center;
+  background: rgba(255,255,255,0.15);
+  border: 3px solid rgba(255,255,255,0.18);
+  font-size:42px;
+  margin: 0 auto 10px;
+}
+
+.btn-cerrar{
+  position:absolute; top:18px; right:18px;
+  background: rgba(255,255,255,0.12);
+  border: none; color: white; padding:8px 14px; border-radius:20px;
+}
+
+.info-estado{ display:none; background:#e8f5e9; border-radius:8px; padding:10px; color:#2e7d32; }
+.info-estado.show{ display:block; }
+.info-error{ display:none; background:#ffebee; border-radius:8px; padding:10px; color:#c62828; }
+.info-error.show{ display:block; }
+
+.editar-modal{
+  display:none; position:fixed; inset:0; align-items:center; justify-content:center;
+  background: rgba(0,0,0,0.4); z-index:9999;
+}
+.editar-modal.show{ display:flex; }
+.editar-modal-content{
+  background:white; padding:20px; border-radius:10px; width:90%; max-width:480px;
+}
+
+.btn-perfil{ padding:12px 16px; border-radius:8px; font-weight:700; }
+.btn-guardar{ background: linear-gradient(135deg, var(--azul-1), var(--azul-2)); color:white; border:none; }
+.btn-volver{ background: #f0f0f0; border:1px solid #e6e6e6; }
+
+.min-vh-100{ min-height:100vh; }
